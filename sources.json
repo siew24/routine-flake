@@ -1,7 +1,7 @@
 {
   "x86_64-linux": {
-    "version": "3.1.0",
+    "version": "3.2.0",
     "url": "https://releases.routine.co/routine/linux/Routine.AppImage",
-    "sha256": "sha256-JJzcOm6sH/dvEsE2vGOlh2vmCln5bBh64SuuSja1P+Y="
+    "sha256": "sha256-kV8pXw9vTQ5wG8ig1fxTuYCVK2BKhZqRbO2FENqVXko="
   }
 }
